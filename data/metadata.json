@@ -1,8 +1,8 @@
 {
   "version": "1.0.0",
-  "total_bookmarks": 1417,
-  "last_updated": "2026-12-06T12:13:35.334Z",
-  "last_bookmark_id": "879b2994-4e9c-445e-a58a-82652b9aa0a0",
+  "total_bookmarks": 1418,
+  "last_updated": "2026-12-23T22:50:43.460Z",
+  "last_bookmark_id": "41b84dfd-daa0-42f7-8e30-0ef1ce143b8a",
   "statistics": {
     "by_type": {
       "article": 1036,
@@ -11,10 +11,10 @@
       "pdf": 13,
       "code": 205,
       "tweet": 10,
-      "other": 108
+      "other": 109
     },
     "by_read_status": {
-      "unread": 1417,
+      "unread": 1418,
       "reading": 0,
       "read": 0
     },
@@ -32,7 +32,7 @@
     "tools": 1,
     "python": 150,
     "visualization": 87,
-    "design": 321,
+    "design": 322,
     "data": 49,
     "tutorial": 373,
     "haskell": 42,
