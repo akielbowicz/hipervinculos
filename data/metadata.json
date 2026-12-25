@@ -1,8 +1,8 @@
 {
   "version": "1.0.0",
-  "total_bookmarks": 1418,
-  "last_updated": "2026-12-23T22:50:43.460Z",
-  "last_bookmark_id": "41b84dfd-daa0-42f7-8e30-0ef1ce143b8a",
+  "total_bookmarks": 1419,
+  "last_updated": "2026-12-25T12:41:40.167Z",
+  "last_bookmark_id": "785b8e5c-ac65-4579-9dfb-1818ac0aa49d",
   "statistics": {
     "by_type": {
       "article": 1036,
@@ -11,10 +11,10 @@
       "pdf": 13,
       "code": 205,
       "tweet": 10,
-      "other": 109
+      "other": 110
     },
     "by_read_status": {
-      "unread": 1418,
+      "unread": 1419,
       "reading": 0,
       "read": 0
     },
