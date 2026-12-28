@@ -1,8 +1,8 @@
 {
   "version": "1.0.0",
-  "total_bookmarks": 1419,
-  "last_updated": "2026-12-25T12:41:40.167Z",
-  "last_bookmark_id": "785b8e5c-ac65-4579-9dfb-1818ac0aa49d",
+  "total_bookmarks": 1420,
+  "last_updated": "2026-12-28T02:35:05.043Z",
+  "last_bookmark_id": "baa5e55b-116a-4d7b-ac1b-e65a0d4bfd5e",
   "statistics": {
     "by_type": {
       "article": 1036,
@@ -11,10 +11,10 @@
       "pdf": 13,
       "code": 205,
       "tweet": 10,
-      "other": 110
+      "other": 111
     },
     "by_read_status": {
-      "unread": 1419,
+      "unread": 1420,
       "reading": 0,
       "read": 0
     },
@@ -40,7 +40,7 @@
     "architecture": 19,
     "javascript": 39,
     "machine-learning": 70,
-    "clojure": 45,
+    "clojure": 46,
     "julia": 45,
     "rust": 19,
     "go": 1
